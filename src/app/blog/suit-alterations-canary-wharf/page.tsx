@@ -134,7 +134,7 @@ export default function SuitAlterationsCanaryWharf() {
 
           <ul className="space-y-4 mb-6">
             {[
-              ['Trouser hemming', 'The most common request. Off-the-peg suits frequently come too long. The right break for daily office wear — not too long to drag, not so short it looks like a break-cut — is a matter of millimetres and preference. A skilled tailor hems to your exact specification.'],
+              ['Trouser hemming', 'from £25'],
               ['Jacket waist suppression', 'Many suits are cut with a boxy waist to fit a wider range of bodies. Taking in the jacket waist and back creates a sharper, more tailored appearance — the difference between wearing a suit and wearing your suit.'],
               ['Sleeve shortening', 'The sleeve break is as important as the trouser break. Too long and the jacket looks ill-fitting; the right length shows exactly the right amount of shirt cuff. Working buttonholes should always be preserved.'],
               ['Waist and seat adjustment', 'As bodies change — whether from gym work or lifestyle — waistband and seat adjustments keep existing suits wearable. Letting out is possible where there is seam allowance; taking in is almost always achievable.'],
@@ -167,12 +167,12 @@ export default function SuitAlterationsCanaryWharf() {
 
           <div className="border border-divider divide-y divide-divider mb-6">
             {[
-              ['Trouser hemming', 'from £18'],
+              ['Trouser hemming', 'from £25'],
               ['Trouser tapering', 'from £18'],
-              ['Waist adjustment', 'from £22'],
+              ['Waist adjustment', 'from £25'],
               ['Jacket body take-in', 'from £18'],
               ['Sleeve shortening', 'from £30'],
-              ['Full suit alteration (jacket + trousers)', 'from £66'],
+              ['Full suit alteration (jacket + trousers)', 'from £73'],
             ].map(([service, price]) => (
               <div key={service} className="flex justify-between px-4 py-3">
                 <span className="font-sans font-light text-muted text-sm">{service}</span>

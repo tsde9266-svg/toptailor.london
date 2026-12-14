@@ -107,7 +107,7 @@ export default function AlterationsThatMakeSuitLookExpensive() {
           <div className="bg-hunter/5 border border-hunter/20 px-6 py-5 mb-12">
             <p className="font-playfair text-lg text-charcoal mb-2">The compound effect</p>
             <p className="font-sans font-light text-muted text-[0.9rem] leading-relaxed">
-              These five alterations are most powerful when done together. A suit with a suppressed waist, correct sleeve length, tapered leg, clean break, and a tidy back seam looks — to any observer — like a suit that cost significantly more than it did. The total alteration cost is typically £80–150. The visual upgrade is disproportionate to the investment.
+              These five alterations are most powerful when done together. A suit with a suppressed waist, correct sleeve length, tapered leg, clean break, and a tidy back seam looks — to any observer — like a suit that cost significantly more than it did. The total cost depends on the fabric, condition and work needed, and is quoted before we begin. The visual upgrade is disproportionate to the investment.
             </p>
           </div>
 

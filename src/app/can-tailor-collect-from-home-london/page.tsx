@@ -81,7 +81,7 @@ const faqPageSchema = {
       name: 'How much does home collection tailoring cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'There is no additional charge for collection and return — the service is included in the alteration price. Trouser hemming starts from £18, suit jacket alterations from £25, dress alterations from £22. A written quote is provided before any work begins.',
+        text: 'There is no additional charge for collection and return — the service is included in the alteration price. Trouser hemming starts from £25, suit jacket alterations from £18, dress alterations from £25. The final price depends on fabric, condition and the work needed. A written quote is provided before any work begins.',
       },
     },
   ],
@@ -196,14 +196,14 @@ export default function CanTailorCollectPage() {
           </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 max-w-3xl">
             {[
-              ['Suit Alterations', 'Jacket, trouser and waistcoat alterations — taking in, letting out, sleeve shortening, trouser hemming and tapering. From £25.'],
-              ['Dress Alterations', 'Shortening, taking in, zip work, strap adjustments — from day dresses to layered evening gowns. From £22.'],
+              ['Suit Alterations', 'Jacket, trouser and waistcoat alterations — taking in, letting out, sleeve shortening, trouser hemming and tapering. From £18.'],
+              ['Dress Alterations', 'Shortening, taking in, zip work, strap adjustments — from day dresses to layered evening gowns. From £25.'],
               ['Trouser & Jean Alterations', 'Hemming, tapering, waist adjustments, original hem preservation. From £18.'],
-              ['Jacket & Coat Alterations', 'Sleeve shortening, body tapering, relining, coat shortening. From £30.'],
+              ['Jacket & Coat Alterations', 'Sleeve shortening, body tapering, relining, coat shortening. From £18.'],
               ['Wedding Dress Alterations', 'Specialist bridal handling — quoted on inspection after collection.'],
               ['Leather Jacket Alterations', 'Expert leather work — zips, sleeves, body — quoted on inspection.'],
-              ['Shirt Alterations', 'Sleeve shortening, body tapering, collar adjustments. From £20.'],
-              ['Zip Repair & Replacement', 'Trouser, dress, jacket and coat zip work. From £25.'],
+              ['Shirt Alterations', 'Sleeve shortening, body tapering, collar adjustments. From £15.'],
+              ['Zip Repair & Replacement', 'Trouser, dress, jacket and coat zip work. From £20.'],
             ].map(([title, desc]) => (
               <div key={title} className="border border-divider p-5">
                 <h3 className="font-playfair text-base font-medium text-charcoal mb-2">{title}</h3>

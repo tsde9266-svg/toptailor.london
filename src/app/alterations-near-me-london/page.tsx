@@ -6,7 +6,7 @@ import FAQ, { faqSchema } from '@/components/FAQ'
 
 export const metadata: Metadata = {
   title: 'Alterations Near Me London | Door Collection from £18',
-  description: 'Alterations near you in Central London, without the shop trip. We collect from your door and return in 5–7 days. Hems from £18.',
+  description: 'Alterations near you in Central London, without the shop trip. We collect from your door and return in 5–7 days. Hems from £20.',
   alternates: { canonical: 'https://www.finetailors.co.uk/alterations-near-me-london' },
   keywords: [
     'alterations near me London',

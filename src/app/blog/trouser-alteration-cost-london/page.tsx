@@ -6,8 +6,8 @@ import Footer from '@/components/Footer'
 import BlogCTA from '@/components/BlogCTA'
 
 export const metadata: Metadata = {
-  title: 'Trouser Alterations Cost London: Hems from £18',
-  description: 'What trouser alterations cost in London: hemming from £18, tapering, waist adjustments, and what affects the price.',
+  title: 'Trouser Alterations Cost London: Hems from £25',
+  description: 'What trouser alterations cost in London: hemming from £25, tapering, waist adjustments, and what affects the price.',
   alternates: { canonical: 'https://www.finetailors.co.uk/blog/trouser-alteration-cost-london' },
   keywords: [
     'trouser alteration cost london',
@@ -28,7 +28,7 @@ const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: 'How Much Do Trouser Alterations Cost in London?',
-  description: 'What trouser alterations cost in London: hemming from £18, tapering, waist adjustments, and what affects the price.',
+  description: 'What trouser alterations cost in London: hemming from £25, tapering, waist adjustments, and what affects the price.',
   image: 'https://www.finetailors.co.uk/og-image.png',
   author: { '@type': 'Organization', '@id': 'https://www.finetailors.co.uk/#organization', name: 'Fine Tailors' },
   publisher: { '@type': 'Organization', '@id': 'https://www.finetailors.co.uk/#organization', name: 'Fine Tailors', logo: { '@type': 'ImageObject', url: 'https://www.finetailors.co.uk/logo-icon.png' } },
@@ -91,13 +91,13 @@ export default function TrouserAlterationCostLondon() {
               </thead>
               <tbody>
                 {[
-                  ['Trouser shortening — standard hem', 'from £18'],
-                  ['Trouser shortening — same finish / turn-ups / tape', 'from £25'],
-                  ['Jeans shortening — standard', 'from £18'],
-                  ['Jeans shortening — same original finish', 'from £25'],
+                  ['Trouser shortening — standard hem', 'from £25'],
+                  ['Trouser shortening — same finish / turn-ups / tape', 'from £30'],
+                  ['Jeans shortening — standard', 'from £20'],
+                  ['Jeans shortening — same original finish', 'from £28'],
                   ['Tapering trousers — 2 seam', 'from £18'],
                   ['Tapering trousers — 4 seam', 'from £28'],
-                  ['Trouser waist adjustment', 'from £22'],
+                  ['Trouser waist adjustment', 'from £25'],
                   ['Jeans waist — same original finish', 'from £28'],
                   ['New pockets (full)', 'from £45'],
                   ['New pockets (half)', 'from £25'],
@@ -124,7 +124,7 @@ export default function TrouserAlterationCostLondon() {
 
           <h2 className="font-playfair text-2xl font-medium text-charcoal mb-4">Is It Worth Altering Trousers?</h2>
           <p className="font-sans font-light text-muted leading-relaxed mb-4">
-            Almost always, yes. A £25 trouser hem on a £180 pair of suit trousers is a straightforward investment. A £18–28 taper on a pair of chinos you wear three times a week is excellent value.
+            Almost always, yes. A trouser hem from £25 on a £180 pair of suit trousers is a straightforward investment. A taper from £18 on a pair of chinos you wear three times a week is excellent value.
           </p>
           <p className="font-sans font-light text-muted leading-relaxed mb-12">
             The exception is very cheap garments where the fabric is so poor that the alteration costs more than a replacement. But for any trousers you wear regularly and want to keep wearing, a professional alteration is worth every penny.

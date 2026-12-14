@@ -94,8 +94,8 @@ export default function TailorCanaryWharf() {
           <h2 className="font-playfair text-[1.75rem] font-medium mb-8">Services &amp; Prices — Collected From Canary Wharf</h2>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 max-w-3xl">
             {[
-              ['Suit Alterations', 'Jacket back take-in from £18 · Sleeve shortening from £30 · Trouser hemming from £18'],
-              ['Trouser & Jean Alterations', 'Shortening from £18 · Tapering from £18 · Waist adjustment from £22'],
+              ['Suit Alterations', 'Jacket back take-in from £18 · Sleeve shortening from £30 · Trouser hemming from £25'],
+              ['Trouser & Jean Alterations', 'Shortening from £25 · Tapering from £18 · Waist adjustment from £25'],
               ['Jacket & Coat Alterations', 'Sleeve shorten from £30 · Body take-in from £18 · Coat shorten from £45'],
               ['Shirt Alterations', 'Sleeve shortening, body tapering, collar adjustments — prices on request'],
               ['Dress Alterations', 'Plain dress shortening from £25 · Dress take-in from £28 · Zip from £28'],

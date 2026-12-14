@@ -53,7 +53,7 @@ const serviceSchema = {
 const jeansServices = [
   {
     title: 'Hem Shortening',
-    desc: 'Shortening jeans to the right length — plain hem, original worn hem preserved, or chain-stitch hem for a more authentic finish. From £18.',
+    desc: 'Shortening jeans to the right length — plain hem, original worn hem preserved, or chain-stitch hem for a more authentic finish. From £20.',
   },
   {
     title: 'Original Hem Preservation',
@@ -61,19 +61,19 @@ const jeansServices = [
   },
   {
     title: 'Leg Tapering',
-    desc: 'Narrowing the leg from the knee or thigh for a slimmer, more contemporary silhouette. Single leg from £18, both legs from £18 per pair.',
+    desc: 'Narrowing the leg from the knee or thigh for a slimmer, more contemporary silhouette. From £18.',
   },
   {
     title: 'Waist Taking-In',
-    desc: 'Reducing the waist where the hips and thighs fit correctly but the waistband is too large — taken in from the back seam. From £22.',
+    desc: 'Reducing the waist where the hips and thighs fit correctly but the waistband is too large — taken in from the back seam. From £28.',
   },
   {
     title: 'Seat & Thigh Adjustment',
-    desc: 'Reducing excess fabric across the seat and upper thigh for a cleaner fit through the back. From £25.',
+    desc: 'Reducing excess fabric across the seat and upper thigh for a cleaner fit through the back. Quoted on inspection.',
   },
   {
     title: 'Crotch & Inner Seam Repair',
-    desc: 'Reinforcing worn or split seams at the inner thigh and crotch — extending the life of well-worn denim. From £20.',
+    desc: 'Reinforcing worn or split seams at the inner thigh and crotch — extending the life of well-worn denim. From £18.',
   },
 ]
 

@@ -76,7 +76,7 @@ const signs = [
     num: '1',
     title: 'The shoulders are too wide or narrow',
     fixable: 'Expensive to fix',
-    desc: 'The shoulder seam should sit exactly at the edge of your shoulder — not further out (creating a divot or ripple at the shoulder cap) and not hanging in. This is the foundation of jacket fit. If the shoulders are significantly off, everything else will be off too regardless of alterations. Shoulder alterations are the most technically complex and expensive alteration available — typically £120+. For an inexpensive suit, this may not be worth doing. For a quality suit you intend to keep, it is worth the investment if the rest of the jacket is good.',
+    desc: 'The shoulder seam should sit exactly at the edge of your shoulder — not further out (creating a divot or ripple at the shoulder cap) and not hanging in. This is the foundation of jacket fit. If the shoulders are significantly off, everything else will be off too regardless of alterations. Shoulder alterations are the most technically complex and expensive alteration available — quoted on inspection. For an inexpensive suit, this may not be worth doing. For a quality suit you intend to keep, it is worth the investment if the rest of the jacket is good.',
     action: 'Have a tailor assess whether alteration or replacement makes more sense for your specific garment.',
   },
   {
@@ -90,21 +90,21 @@ const signs = [
     num: '3',
     title: 'The sleeves are too long',
     fixable: 'Easy',
-    desc: 'Jacket sleeves should show 1–1.5cm of shirt cuff below the jacket sleeve. Too long, and the jacket looks as though it belongs to someone with longer arms — and the shirt cuff is entirely hidden. Too short, and the shirt cuff is exposed to an ungainly degree. Sleeve shortening is one of the more affordable alterations, but it must be done carefully. Jackets with working buttonholes — actual functional buttonholes on the sleeve — require shortening from the shoulder end rather than the cuff, which is more work. From £30.',
+    desc: 'Jacket sleeves should show 1–1.5cm of shirt cuff below the jacket sleeve. Too long, and the jacket looks as though it belongs to someone with longer arms — and the shirt cuff is entirely hidden. Too short, and the shirt cuff is exposed to an ungainly degree. Sleeve shortening is one of the more affordable alterations, but it must be done carefully. Jackets with working buttonholes — actual functional buttonholes on the sleeve — require shortening from the shoulder end rather than the cuff, which is more work. From £30 at the cuff, £65 from the shoulder.',
     action: 'Have your sleeves measured with the shirt you normally wear with the suit.',
   },
   {
     num: '4',
     title: 'The trousers break is wrong',
     fixable: 'Easy and very visible',
-    desc: 'The trouser break — how much fabric gathers at the shoe — is one of the most visible fit details. Too much break and the trousers drag; too little and they look awkwardly short. Modern preference tends toward a clean half-break or no break — but what looks right depends on the trouser cut, the shoe style and your personal preference. Trouser hemming is one of the most requested and most affordable alterations. From £18.',
+    desc: 'The trouser break — how much fabric gathers at the shoe — is one of the most visible fit details. Too much break and the trousers drag; too little and they look awkwardly short. Modern preference tends toward a clean half-break or no break — but what looks right depends on the trouser cut, the shoe style and your personal preference. Trouser hemming is one of the most requested and most affordable alterations. From £25.',
     action: 'Have trousers hemmed wearing the shoes you normally wear with the suit.',
   },
   {
     num: '5',
     title: 'The waist is too loose or too tight',
     fixable: 'Usually easy',
-    desc: 'A trouser waist that gaps at the back or requires a belt to hold it up is uncomfortable and looks wrong under a jacket. Taking in the waistband is straightforward. Letting it out depends on the seam allowance — most suits have 1–2 inches of allowance. Some have none. This varies by brand and price point. From £22.',
+    desc: 'A trouser waist that gaps at the back or requires a belt to hold it up is uncomfortable and looks wrong under a jacket. Taking in the waistband is straightforward. Letting it out depends on the seam allowance — most suits have 1–2 inches of allowance. Some have none. This varies by brand and price point. From £25.',
     action: 'Ask your tailor to check the seam allowance before committing to letting out.',
   },
   {

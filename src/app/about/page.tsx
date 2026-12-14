@@ -122,7 +122,7 @@ export default function AboutPage() {
               ['Suit Alterations', 'Jacket, trouser and waistcoat alterations for both off-the-peg and bespoke suits.'],
               ['Dress Alterations', 'From plain day dresses to layered evening gowns — shortening, taking in, zip work.'],
               ['Trouser & Jean Alterations', 'Hemming, tapering, waist adjustments, pocket work — from £18.'],
-              ['Jacket & Coat Alterations', 'Sleeve shortening, body tapering, relining, coat shortening — from £30.'],
+              ['Jacket & Coat Alterations', 'Sleeve shortening, body tapering, relining, coat shortening — from £18.'],
               ['Wedding Dress Alterations', 'Specialist handling for bridal and occasion wear — quoted on inspection.'],
               ['Leather Jacket Alterations', 'Expert work on leather garments — sleeves, body, zip replacement — quoted on inspection.'],
               ['Shirt Alterations', 'Sleeve shortening, body tapering, collar adjustments.'],

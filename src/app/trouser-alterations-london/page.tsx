@@ -42,13 +42,13 @@ const serviceSchema = {
 }
 
 const alterationTypes = [
-  { title: 'Trouser Hemming', desc: 'Shortened to the correct break — plain hem, turn-up, or invisible machine stitch. From £18.' },
+  { title: 'Trouser Hemming', desc: 'Shortened to the correct break — plain hem, turn-up, or invisible machine stitch. From £25.' },
   { title: 'Trouser Tapering', desc: 'Slimming the leg from knee to hem or throughout for a modern silhouette. From £18.' },
-  { title: 'Waist Taking In or Letting Out', desc: 'Adjusting the waistband for a precise fit. From £22.' },
-  { title: 'Seat Adjustment', desc: 'Taking in or releasing the seat for comfort and shape. From £22.' },
+  { title: 'Waist Taking In or Letting Out', desc: 'Adjusting the waistband for a precise fit. From £25.' },
+  { title: 'Seat Adjustment', desc: 'Taking in or releasing the seat for comfort and shape. Quoted on inspection.' },
   { title: 'Crotch Repair & Reinforcement', desc: 'Repairing worn seams or adding reinforcement to high-wear areas. Quoted on inspection.' },
-  { title: 'Turn-Up Addition or Removal', desc: 'Adding or removing a trouser turn-up to change the finish. From £22.' },
-  { title: 'Jean Alterations', desc: 'Hemming and tapering jeans with the original stitching preserved where possible. From £18.' },
+  { title: 'Turn-Up Addition or Removal', desc: 'Adding or removing a trouser turn-up to change the finish. From £30.' },
+  { title: 'Jean Alterations', desc: 'Hemming and tapering jeans with the original stitching preserved where possible. From £18 tapering, £20 hemming.' },
   { title: 'Lining & Pocket Repairs', desc: 'Replacing worn trouser lining or repairing pockets. Quoted on inspection.' },
 ]
 

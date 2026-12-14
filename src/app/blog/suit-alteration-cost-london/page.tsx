@@ -7,7 +7,7 @@ import BlogCTA from '@/components/BlogCTA'
 
 export const metadata: Metadata = {
   title: 'Suit Alterations Cost London 2026: Real Prices',
-  description: 'What suit alterations cost in London: trouser hems from £18, jackets from £25, plus what changes the price. Full price list inside.',
+  description: 'What suit alterations cost in London: trouser hems from £25, jackets from £18, plus what changes the price. Full price list inside.',
   alternates: { canonical: 'https://www.finetailors.co.uk/blog/suit-alteration-cost-london' },
   keywords: [
     'suit alteration cost London',
@@ -92,7 +92,7 @@ export default function SuitAlterationCostLondon() {
             <li><strong className="font-medium text-charcoal">Turnaround required.</strong> Express 24–48 hour service carries a premium over standard 3–5 day turnaround.</li>
           </ul>
 
-          <h2 className="font-playfair text-2xl font-medium text-charcoal mb-4">Typical Suit Alteration Prices in London</h2>
+          <h2 className="font-playfair text-2xl font-medium text-charcoal mb-4">Our Suit Alteration Starting Prices</h2>
           <p className="font-sans font-light text-muted leading-relaxed mb-4">
             As a general guide, here is what you might expect to pay for common suit alterations in London:
           </p>
@@ -101,19 +101,19 @@ export default function SuitAlterationCostLondon() {
               <thead>
                 <tr className="bg-hunter/5 border-b border-divider">
                   <th className="text-left px-5 py-3 font-medium text-charcoal">Alteration</th>
-                  <th className="text-left px-5 py-3 font-medium text-charcoal">Typical Range (London)</th>
+                  <th className="text-left px-5 py-3 font-medium text-charcoal">Starting Price</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ['Trouser hemming', '£15–£30'],
-                  ['Trouser waist taken in / let out', '£20–£40'],
-                  ['Jacket waist suppression', '£35–£65'],
-                  ['Jacket chest taken in / let out', '£40–£75'],
-                  ['Sleeve shortening (without buttons)', '£20–£35'],
-                  ['Sleeve shortening (working buttons)', '£35–£65'],
-                  ['Shoulder adjustment', '£60–£120+'],
-                  ['Full suit (jacket + trousers)', '£80–£180+'],
+                  ['Trouser hemming', 'from £25'],
+                  ['Trouser waist taken in / let out', 'from £25'],
+                  ['Jacket waist suppression', 'from £18'],
+                  ['Jacket chest taken in / let out', 'quoted on inspection'],
+                  ['Sleeve shortening (without buttons)', 'from £30'],
+                  ['Sleeve shortening (working buttons)', 'from £65'],
+                  ['Shoulder adjustment', 'quoted on inspection'],
+                  ['Full suit (jacket + trousers)', 'from £73'],
                 ].map(([alt, price], i) => (
                   <tr key={i} className={`border-b border-divider last:border-b-0 ${i % 2 === 0 ? '' : 'bg-hunter/[0.02]'}`}>
                     <td className="px-5 py-3 font-light text-charcoal">{alt}</td>

@@ -40,9 +40,10 @@ const categoryImages: Record<string, string> = {
   repairs:       'https://images.unsplash.com/photo-1503792501406-2c40da09e1e2?w=1200&q=70&auto=format&fit=crop',
 }
 
+// Every listed price is a starting price; the final quote follows inspection.
 function fmt(price: number, note?: string) {
   if (note === 'quote') return 'Quote'
-  return note === 'from' ? `from £${price}` : `£${price}`
+  return `from £${price}`
 }
 
 export default function PricesPage() {
@@ -72,13 +73,20 @@ export default function PricesPage() {
               Services &amp; <em className="italic">Pricing</em>
             </h1>
             <p className="font-sans font-light text-parchment/80 max-w-lg leading-relaxed">
-              All prices include collection and return to your London address. Specialist items are quoted on inspection — we confirm before any work begins. Minimum order £20.
+              All prices are starting prices and include collection and return to your London address. Your exact quote is confirmed after inspection, before any work begins. Minimum order £20.
             </p>
           </div>
         </div>
 
         {/* Categories */}
         <div className="px-8 lg:px-24 py-12 space-y-12 max-w-4xl">
+          <div className="border border-hunter/20 bg-hunter/5 p-6">
+            <p className="font-playfair text-base font-medium text-charcoal mb-2">Please note: these are starting prices</p>
+            <p className="font-sans font-light text-sm text-muted leading-relaxed">
+              Every garment is different. The final price depends on the fabric, construction and condition of your item and the amount of work needed, so it may be higher than the starting price shown. We inspect your garment and confirm the exact price before any work begins — you only go ahead if you approve it. See our{' '}
+              <Link href="/terms" className="text-hunter underline">Terms of Service</Link>.
+            </p>
+          </div>
           {categories.map(cat => {
             const desc       = descriptions[cat.id]
             const hasQuotes  = cat.items.every(i => i.note === 'quote')

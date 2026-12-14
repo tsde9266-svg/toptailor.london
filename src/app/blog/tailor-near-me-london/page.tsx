@@ -159,16 +159,16 @@ export default function TailorNearMeLondon() {
               </thead>
               <tbody>
                 {[
-                  ['Trouser shortening / hemming', '£18'],
-                  ['Trouser tapering (leg slim)', '£18'],
-                  ['Trouser waist adjustment', '£22'],
-                  ['Jacket sleeve shortening', '£30'],
-                  ['Jacket waist suppression', '£18'],
-                  ['Dress shortening', '£25'],
-                  ['Dress taking in', '£28'],
-                  ['Zip replacement (dress / trousers)', '£20'],
-                  ['Shirt body slim', '£18'],
-                  ['Coat shortening', '£45'],
+                  ['Trouser shortening / hemming', 'from £25'],
+                  ['Trouser tapering (leg slim)', 'from £18'],
+                  ['Trouser waist adjustment', 'from £25'],
+                  ['Jacket sleeve shortening', 'from £30'],
+                  ['Jacket waist suppression', 'from £18'],
+                  ['Dress shortening', 'from £25'],
+                  ['Dress taking in', 'from £28'],
+                  ['Zip replacement (dress / trousers)', 'from £20'],
+                  ['Shirt body slim', 'from £18'],
+                  ['Coat shortening', 'from £45'],
                   ['Leather jacket alterations', 'Quote on inspection'],
                   ['Wedding dress alterations', 'Quote on inspection'],
                 ].map(([svc, price], i) => (

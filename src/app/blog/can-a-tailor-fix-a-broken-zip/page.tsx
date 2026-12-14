@@ -109,15 +109,15 @@ export default function CanATailorFixABrokenZip() {
               <thead>
                 <tr className="bg-hunter/5 border-b border-divider">
                   <th className="text-left px-5 py-3 font-medium text-charcoal">Zip Repair</th>
-                  <th className="text-left px-5 py-3 font-medium text-charcoal">Typical Cost</th>
+                  <th className="text-left px-5 py-3 font-medium text-charcoal">Starting Price</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ['Slider replacement only', '£10–£18'],
-                  ['Trouser fly zip replacement', '£18–£28'],
-                  ['Dress invisible zip replacement', '£25–£40'],
-                  ['Jacket / coat zip replacement', '£28–£45'],
+                  ['Slider replacement only', 'quoted on inspection'],
+                  ['Trouser fly zip replacement', 'from £20'],
+                  ['Dress invisible zip replacement', 'from £28'],
+                  ['Jacket / coat zip replacement', 'quoted on inspection'],
                   ['Leather jacket zip (specialist)', 'Quote on inspection'],
                 ].map(([repair, cost], i) => (
                   <tr key={i} className={`border-b border-divider last:border-b-0 ${i % 2 === 0 ? '' : 'bg-hunter/[0.02]'}`}>

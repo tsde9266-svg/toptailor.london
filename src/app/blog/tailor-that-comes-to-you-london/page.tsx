@@ -107,7 +107,7 @@ export default function TailorThatComesToYouLondon() {
             <tbody>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Suit Alterations</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Jacket, trouser and waistcoat work — taking in, letting out, sleeve shortening, trouser hemming and tapering. From £25.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Jacket, trouser and waistcoat work — taking in, letting out, sleeve shortening, trouser hemming and tapering. From £18.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Trouser & Jean Alterations</td>
@@ -115,11 +115,11 @@ export default function TailorThatComesToYouLondon() {
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Dress Alterations</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Shortening, taking in, zip work, strap adjustments. Evening gowns, day dresses and occasion wear. From £22.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Shortening, taking in, zip work, strap adjustments. Evening gowns, day dresses and occasion wear. From £25.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Jacket & Coat Alterations</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Sleeve shortening, body tapering, relining, coat shortening. From £30.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Sleeve shortening, body tapering, relining, coat shortening. From £18.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Wedding Dress Alterations</td>
@@ -131,11 +131,11 @@ export default function TailorThatComesToYouLondon() {
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Shirt Alterations</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Sleeve shortening, body tapering, collar adjustments. From £20.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Sleeve shortening, body tapering, collar adjustments. From £15.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Zip Repair & Replacement</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Trouser zips from £25, dress zips from £28, jacket and coat zips from £35.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Trouser zips from £20, dress zips from £28; jacket and coat zips quoted on inspection.</td>
             </tr>
             </tbody>
           </table>

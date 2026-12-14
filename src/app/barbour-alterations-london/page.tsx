@@ -103,7 +103,7 @@ export default function BarbourAlterationsLondon() {
               { title: 'Length Shortening', desc: 'Reducing jacket length — achievable on most Barbour styles. Assessed on inspection.' },
               { title: 'Zip & Fastener Repair', desc: 'Replacing main zip or press studs. We source compatible hardware for Barbour models.' },
               { title: 'Lining Repair', desc: 'Repairing or replacing the interior tartan or quilted lining on worn Barbour jackets.' },
-              { title: 'Pocket Repair', desc: 'Repairing torn pocket linings and re-stitching pocket openings. From £20.' },
+              { title: 'Pocket Repair', desc: 'Repairing torn pocket linings and re-stitching pocket openings. From £25.' },
             ].map(({ title, desc }) => (
               <div key={title} className="border border-divider p-5">
                 <h3 className="font-playfair text-base font-medium text-charcoal mb-2">{title}</h3>

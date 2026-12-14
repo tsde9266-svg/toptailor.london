@@ -107,23 +107,23 @@ export default function SuitAlterationsNearMeLondon() {
             <tbody>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Jacket Taking In or Letting Out</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Body width adjustment at the side seams — the most common suit jacket alteration. From £35.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Body width adjustment at the side seams — the most common suit jacket alteration. From £18.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Sleeve Shortening</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Shortening the jacket sleeves with or without working buttonholes. From £25.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Shortening the jacket sleeves with or without working buttonholes. From £30.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Trouser Hemming</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Plain hem or turn-up hem — the most common trouser alteration. From £18.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Plain hem or turn-up hem — the most common trouser alteration. From £25.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Trouser Tapering</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Narrowing the trouser leg for a modern silhouette. From £22.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Narrowing the trouser leg for a modern silhouette. From £18.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Trouser Waist Adjustment</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Taking in or letting out the trouser waist at the back. From £22.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Taking in or letting out the trouser waist at the back. From £25.</td>
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Jacket Shoulder Adjustment</td>
@@ -135,7 +135,7 @@ export default function SuitAlterationsNearMeLondon() {
             </tr>
             <tr className="border-t border-divider">
               <td className="py-3 pr-6 font-sans font-light text-sm text-charcoal">Trouser Seat Adjustment</td>
-              <td className="py-3 font-sans font-light text-sm text-muted">Seat letting out or taking in for fit through the hips and thighs. From £28.</td>
+              <td className="py-3 font-sans font-light text-sm text-muted">Seat letting out or taking in for fit through the hips and thighs. Quoted on inspection.</td>
             </tr>
             </tbody>
           </table>

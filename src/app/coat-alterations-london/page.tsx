@@ -46,10 +46,10 @@ const alterationTypes = [
   { title: 'Sleeve Shortening', desc: 'Adjusting sleeve length — particularly important on structured overcoats. From £30.' },
   { title: 'Body Take-In', desc: 'Taking in the body of the coat for a more fitted, contemporary look. From £18.' },
   { title: 'Shoulder Adjustment', desc: 'Correcting shoulder fit on overcoats — technically demanding, quoted on inspection.' },
-  { title: 'Lining Replacement', desc: 'Replacing worn or torn coat lining with quality matching fabric. From £60.' },
-  { title: 'Button Replacement', desc: 'Replacing worn or mismatched buttons to refresh a coat. From £15.' },
+  { title: 'Lining Replacement', desc: 'Replacing worn or torn coat lining with quality matching fabric. From £75.' },
+  { title: 'Button Replacement', desc: 'Replacing worn or mismatched buttons to refresh a coat. Quoted on inspection.' },
   { title: 'Collar Repair & Reattachment', desc: 'Repairing worn collar areas or reattaching a detached collar. Quoted on inspection.' },
-  { title: 'Pocket Repair', desc: 'Repairing torn pocket linings and re-stitching pocket openings. From £20.' },
+  { title: 'Pocket Repair', desc: 'Repairing torn pocket linings and re-stitching pocket openings. From £25.' },
 ]
 
 export default function CoatAlterationsLondon() {

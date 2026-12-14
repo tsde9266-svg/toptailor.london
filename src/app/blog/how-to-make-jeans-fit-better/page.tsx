@@ -115,17 +115,17 @@ export default function HowToMakeJeansFitBetter() {
               <thead>
                 <tr className="bg-hunter/5 border-b border-divider">
                   <th className="text-left px-5 py-3 font-medium text-charcoal">Alteration</th>
-                  <th className="text-left px-5 py-3 font-medium text-charcoal">Typical Cost</th>
+                  <th className="text-left px-5 py-3 font-medium text-charcoal">Starting Price</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ['Leg taper — 2 seam', '£18–£25'],
-                  ['Leg taper — 4 seam', '£25–£35'],
-                  ['Waist take-in', '£22–£32'],
-                  ['Jeans shortening — standard finish', '£18'],
-                  ['Jeans shortening — same original finish', '£25'],
-                  ['Seat reduction', '£30–£45'],
+                  ['Leg taper — 2 seam', 'from £18'],
+                  ['Leg taper — 4 seam', 'from £28'],
+                  ['Waist take-in', 'from £28'],
+                  ['Jeans shortening — standard finish', 'from £20'],
+                  ['Jeans shortening — same original finish', 'from £28'],
+                  ['Seat reduction', 'quoted on inspection'],
                 ].map(([alt, cost], i) => (
                   <tr key={i} className={`border-b border-divider last:border-b-0 ${i % 2 === 0 ? '' : 'bg-hunter/[0.02]'}`}>
                     <td className="px-5 py-3 font-light text-charcoal">{alt}</td>

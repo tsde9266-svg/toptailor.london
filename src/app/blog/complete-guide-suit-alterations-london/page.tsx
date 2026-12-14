@@ -56,7 +56,7 @@ const faqSchema = {
       name: 'How much does it cost to alter a suit in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Basic suit alterations in London cost from £18 for trouser hemming, £30 for sleeve shortening and £18 for body take-in. A full suit alteration covering jacket and trousers typically costs £60–£120 depending on the extent of the work. Prices vary between tailors — fast-alteration services may be cheaper but the result on a quality suit reflects it.',
+        text: 'Basic suit alterations in London cost from £25 for trouser hemming, £30 for sleeve shortening and £18 for body take-in. A full suit alteration covering jacket and trousers typically starts from £73 depending on the extent of the work. Prices vary between tailors — fast-alteration services may be cheaper but the result on a quality suit reflects it.',
       },
     },
     {
@@ -174,14 +174,14 @@ export default function CompleteGuideSuitAlterationsLondon() {
 
           <div className="border border-divider divide-y divide-divider mb-6">
             {[
-              ['Trouser hemming', 'from £18', 'Per pair. Turn-up or plain hem.'],
+              ['Trouser hemming', 'from £25', 'Per pair. Turn-up or plain hem.'],
               ['Trouser tapering', 'from £18', 'Leg silhouette adjustment.'],
-              ['Waist adjustment (in or out)', 'from £22', 'Waistband modification.'],
+              ['Waist adjustment (in or out)', 'from £25', 'Waistband modification.'],
               ['Jacket body take-in', 'from £18', 'Side seam suppression.'],
-              ['Sleeve shortening', 'from £30', 'Working buttonholes preserved.'],
-              ['Lining repair', 'from £35', 'Jacket or trouser.'],
-              ['Full suit (jacket + trousers)', 'from £66', 'Jacket body + sleeve + trouser hem.'],
-              ['Shoulder alteration', 'from £120', 'Complex — quoted individually.'],
+              ['Sleeve shortening', 'from £30', 'From the cuff. Working buttonholes from £65.'],
+              ['Lining repair', 'quote', 'Jacket or trouser.'],
+              ['Full suit (jacket + trousers)', 'from £73', 'Jacket body + sleeve + trouser hem.'],
+              ['Shoulder alteration', 'quote', 'Complex — quoted individually.'],
             ].map(([service, price, note]) => (
               <div key={service} className="flex flex-wrap justify-between px-4 py-3 gap-2">
                 <div>

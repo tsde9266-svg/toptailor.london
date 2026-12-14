@@ -65,7 +65,7 @@ const faqSchema = {
       name: 'How much does it cost to alter a leather jacket in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Leather jacket alteration costs in London vary by the type and extent of the work. Sleeve shortening typically costs £60–£120 depending on the cuff construction. Body take-in is assessed individually. All leather jacket work at Fine Tailors is quoted individually after inspection — there are no fixed prices because each jacket is different.',
+        text: 'Leather jacket alteration costs in London vary by the type and extent of the work. The price depends on the cuff construction, leather type and condition. All leather jacket work at Fine Tailors is quoted individually after inspection — there are no fixed prices because each jacket is different.',
       },
     },
   ],

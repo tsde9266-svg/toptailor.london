@@ -293,6 +293,7 @@ export default function CheckoutPage() {
             £{total}{hasQuoteItems ? ' + quote items' : ''}
           </span>
         </div>
+        <p className="font-sans text-[0.6875rem] text-muted mt-3">Starting prices only. Your final quote depends on fabric, condition and work needed.</p>
       </div>
 
       <form onSubmit={e => { e.preventDefault(); setStep('book') }} className="space-y-6">
@@ -439,6 +440,7 @@ export default function CheckoutPage() {
             £{total}{hasQuoteItems ? ' + quote items' : ''}
           </span>
         </div>
+        <p className="font-sans text-[0.6875rem] text-muted mt-3">Starting prices only. Your final quote depends on fabric, condition and work needed.</p>
       </div>
 
       {/* Collection address */}

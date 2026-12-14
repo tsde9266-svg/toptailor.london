@@ -116,7 +116,7 @@ export default function TailorNearMeFulham() {
           <h2 className="font-playfair text-[1.75rem] font-medium mb-4">Prices for Fulham Alterations</h2>
           <div className="border border-divider divide-y divide-divider mb-8">
             {[
-              ['Trouser hemming', 'from £18'],
+              ['Trouser hemming', 'from £25'],
               ['Trouser tapering', 'from £18'],
               ['Jacket sleeve shortening', 'from £30'],
               ['Jacket back take-in', 'from £18'],

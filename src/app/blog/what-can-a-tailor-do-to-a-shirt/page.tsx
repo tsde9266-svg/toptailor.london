@@ -122,16 +122,16 @@ export default function WhatCanATailorDoToAShirt() {
               <thead>
                 <tr className="bg-hunter/5 border-b border-divider">
                   <th className="text-left px-5 py-3 font-medium text-charcoal">Alteration</th>
-                  <th className="text-left px-5 py-3 font-medium text-charcoal">Typical Cost</th>
+                  <th className="text-left px-5 py-3 font-medium text-charcoal">Starting Price</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ['Take in body — sides', '£18–£28'],
-                  ['Take in body — back panel', '£15–£22'],
-                  ['Shorten sleeves', '£15–£25'],
-                  ['Shorten body / hem', '£15–£22'],
-                  ['Slim cuffs', '£18–£28'],
+                  ['Take in body — sides', 'from £18'],
+                  ['Take in body — back panel', 'from £15'],
+                  ['Shorten sleeves', 'from £30'],
+                  ['Shorten body / hem', 'from £28'],
+                  ['Slim cuffs', 'quoted on inspection'],
                 ].map(([alt, cost], i) => (
                   <tr key={i} className={`border-b border-divider last:border-b-0 ${i % 2 === 0 ? '' : 'bg-hunter/[0.02]'}`}>
                     <td className="px-5 py-3 font-light text-charcoal">{alt}</td>

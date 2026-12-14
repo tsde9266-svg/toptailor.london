@@ -116,7 +116,7 @@ export default function CartDrawer() {
                 £{total}{items.some(i => i.price === 0) ? ' + quotes' : ''}
               </span>
             </div>
-            <p className="font-sans text-[0.6875rem] text-muted">Minimum order £20</p>
+            <p className="font-sans text-[0.6875rem] text-muted">Starting prices only. Your final quote depends on fabric, condition and work needed. Minimum order £20.</p>
 
             {/* Proceed CTA */}
             <button

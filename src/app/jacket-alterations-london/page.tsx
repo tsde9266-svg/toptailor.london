@@ -43,12 +43,12 @@ const serviceSchema = {
 
 const alterationTypes = [
   { title: 'Sleeve Shortening', desc: 'Precise sleeve shortening with working buttonholes preserved. From £30.' },
-  { title: 'Sleeve Lengthening', desc: 'Letting down sleeves where fabric allows. From £30.' },
+  { title: 'Sleeve Lengthening', desc: 'Letting down sleeves where fabric allows. From £35.' },
   { title: 'Body Take-In (Waist Suppression)', desc: 'Taking in the side seams to create a sharper, more tailored silhouette. From £18.' },
   { title: 'Shoulder Adjustment', desc: 'The most technically demanding jacket alteration — handled by our master tailor. Quoted on inspection.' },
   { title: 'Back Seam Take-In', desc: 'Reducing the back to improve fit through the seat and shoulder blades. From £18.' },
-  { title: 'Lining Repair or Replacement', desc: 'Replacing torn or worn jacket lining — invisible result. From £35.' },
-  { title: 'Button Replacement', desc: 'Replacing buttons to update a jacket or match a missing button. From £15.' },
+  { title: 'Lining Repair or Replacement', desc: 'Replacing torn or worn jacket lining — invisible result. Relining from £75.' },
+  { title: 'Button Replacement', desc: 'Replacing buttons to update a jacket or match a missing button. Quoted on inspection.' },
   { title: 'Collar & Lapel Adjustments', desc: 'Correcting collar roll, reattaching lapels or adjusting notch — quoted on inspection.' },
 ]
 

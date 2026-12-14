@@ -134,7 +134,7 @@ export default function CollectionTailorVsShopLondon() {
               },
               {
                 title: 'Simple, low-cost work',
-                desc: 'For a £15 trouser hem on a pair you don\'t particularly care about, a local alteration shop is perfectly adequate. Collection services add value for quality garments and multiple pieces — not always for a single simple job on a cheap garment.',
+                desc: 'For a single trouser hem on a pair you don\'t particularly care about, a local alteration shop is perfectly adequate. Collection services add value for quality garments and multiple pieces — not always for a single simple job on a cheap garment.',
               },
               {
                 title: 'You\'re already passing',

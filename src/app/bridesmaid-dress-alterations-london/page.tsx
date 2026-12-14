@@ -106,13 +106,13 @@ export default function BridesmaidDressAlterationsPage() {
             </thead>
             <tbody>
               {[
-                ['Dress hemming', 'From £22'],
-                ['Bodice taking-in', 'From £30'],
-                ['Strap shortening or adjustment', 'From £15'],
+                ['Dress hemming', 'From £25'],
+                ['Bodice taking-in', 'Quoted on inspection'],
+                ['Strap shortening or adjustment', 'From £18'],
                 ['Zip replacement', 'From £28'],
-                ['Back opening adjustment', 'From £25'],
+                ['Back opening adjustment', 'Quoted on inspection'],
                 ['Bustle or train work', 'Quoted on inspection'],
-                ['Floor length adjustment (multiple layers)', 'From £45'],
+                ['Floor length adjustment (multiple layers)', 'From £35'],
                 ['Full re-fit (multiple alterations)', 'Quoted on inspection'],
               ].map(([name, price]) => (
                 <tr key={name} className="border-t border-divider">

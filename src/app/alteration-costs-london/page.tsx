@@ -6,11 +6,11 @@ import FAQ, { faqSchema } from '@/components/FAQ'
 
 export const metadata: Metadata = {
   title: 'Alteration Costs London 2026 | Prices for Every Service | Fine Tailors',
-  description: 'Clear alteration prices for Central London. Trouser hemming from £18, suit jacket from £25, dress alterations from £22. Home collection included. Fine Tailors.',
+  description: 'Clear alteration prices for Central London. Trouser hemming from £25, suit jacket from £18, dress alterations from £25. Starting prices. Home collection included. Fine Tailors.',
   alternates: { canonical: 'https://www.finetailors.co.uk/alteration-costs-london' },
   openGraph: {
     title: 'Alteration Costs London 2026 | Fine Tailors Price Guide',
-    description: 'Clear London alteration prices: trouser hem from £18, suit jacket from £25, dress from £22. Collection and return included.',
+    description: 'Clear London alteration prices: trouser hem from £25, suit jacket from £18, dress from £25. Starting prices. Collection and return included.',
     url: 'https://www.finetailors.co.uk/alteration-costs-london',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Fine Tailors — Alteration Costs London' }],
   },
@@ -34,7 +34,7 @@ const faqPageSchema = {
       name: 'How much do clothing alterations cost in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'London alteration prices vary by garment and alteration type. Trouser hemming starts from £18. Suit jacket alterations start from £25. Dress alterations start from £22. Coat alterations start from £30. Wedding dress and leather garment work is quoted on inspection. Fine Tailors includes collection and return from your Central London home in the alteration price.',
+        text: 'London alteration prices vary by garment and alteration type. Trouser hemming starts from £25. Suit jacket alterations start from £18. Dress alterations start from £25. Coat shortening starts from £45. These are starting prices; the final price depends on fabric, condition and the work needed. Wedding dress and leather garment work is quoted on inspection. Fine Tailors includes collection and return from your Central London home in the alteration price.',
       },
     },
     {
@@ -42,7 +42,7 @@ const faqPageSchema = {
       name: 'How much does it cost to alter a suit in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Suit alteration costs in London: trouser hemming from £18, trouser tapering from £22, jacket sleeve shortening from £25, jacket body taking-in from £35, waistcoat alterations from £20. A full suit (jacket and trousers) alteration typically costs £60–£120 depending on the extent of work.',
+        text: 'Suit alteration costs in London: trouser hemming from £25, trouser tapering from £18, jacket sleeve shortening from £30, jacket body taking-in from £18. Waistcoat alterations are quoted on inspection. A full suit (jacket and trousers) alteration typically starts from £73 and depends on fabric, condition and the extent of work.',
       },
     },
     {
@@ -58,7 +58,7 @@ const faqPageSchema = {
       name: 'How much do dress alterations cost in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Dress alteration costs in London: hemming from £22, taking-in from £25, zip replacement from £28, strap adjustment from £15. Evening gowns and layered dresses cost more depending on complexity. Wedding dress and bridal alterations are quoted on inspection.',
+        text: 'Dress alteration costs in London: hemming from £25, taking-in from £28, zip replacement from £28, strap adjustment from £18. Evening gowns and layered dresses cost more depending on complexity. Wedding dress and bridal alterations are quoted on inspection.',
       },
     },
   ],
@@ -68,61 +68,61 @@ const services = [
   {
     category: 'Trousers & Jeans',
     items: [
-      { name: 'Trouser hemming (plain)', price: 'From £18' },
-      { name: 'Trouser hemming (turn-up)', price: 'From £22' },
-      { name: 'Trouser tapering', price: 'From £22' },
-      { name: 'Trouser waist adjustment', price: 'From £22' },
-      { name: 'Trouser seat adjustment', price: 'From £28' },
-      { name: 'Jean hemming (plain)', price: 'From £18' },
+      { name: 'Trouser hemming (plain)', price: 'From £25' },
+      { name: 'Trouser hemming (turn-up)', price: 'From £30' },
+      { name: 'Trouser tapering', price: 'From £18' },
+      { name: 'Trouser waist adjustment', price: 'From £25' },
+      { name: 'Trouser seat adjustment', price: 'Quoted on inspection' },
+      { name: 'Jean hemming (plain)', price: 'From £20' },
       { name: 'Jean hemming (original hem preserved)', price: 'From £28' },
-      { name: 'Jean tapering', price: 'From £22' },
+      { name: 'Jean tapering', price: 'From £18' },
     ],
   },
   {
     category: 'Suit Jackets',
     items: [
-      { name: 'Sleeve shortening (plain)', price: 'From £25' },
-      { name: 'Sleeve shortening (with working buttonholes)', price: 'From £40' },
-      { name: 'Body taking-in (side seams)', price: 'From £35' },
-      { name: 'Chest letting-out', price: 'From £35' },
+      { name: 'Sleeve shortening (plain)', price: 'From £30' },
+      { name: 'Sleeve shortening (with working buttonholes)', price: 'From £65' },
+      { name: 'Body taking-in (side seams)', price: 'From £18' },
+      { name: 'Chest letting-out', price: 'Quoted on inspection' },
       { name: 'Shoulder adjustment', price: 'Quoted on inspection' },
     ],
   },
   {
     category: 'Dresses',
     items: [
-      { name: 'Dress hemming', price: 'From £22' },
-      { name: 'Dress taking-in', price: 'From £25' },
-      { name: 'Strap shortening or adjustment', price: 'From £15' },
+      { name: 'Dress hemming', price: 'From £25' },
+      { name: 'Dress taking-in', price: 'From £28' },
+      { name: 'Strap shortening or adjustment', price: 'From £18' },
       { name: 'Zip replacement', price: 'From £28' },
-      { name: 'Evening gown alterations', price: 'From £35' },
+      { name: 'Evening gown alterations', price: 'Quoted on inspection' },
     ],
   },
   {
     category: 'Shirts',
     items: [
-      { name: 'Sleeve shortening', price: 'From £20' },
-      { name: 'Body tapering', price: 'From £22' },
-      { name: 'Collar adjustment', price: 'From £18' },
+      { name: 'Sleeve shortening', price: 'From £30' },
+      { name: 'Body tapering', price: 'From £18' },
+      { name: 'Collar adjustment', price: 'From £20' },
     ],
   },
   {
     category: 'Jackets & Coats',
     items: [
       { name: 'Jacket sleeve shortening', price: 'From £30' },
-      { name: 'Jacket body tapering', price: 'From £35' },
+      { name: 'Jacket body tapering', price: 'From £18' },
       { name: 'Coat shortening', price: 'From £45' },
-      { name: 'Coat body adjustment', price: 'From £35' },
+      { name: 'Coat body adjustment', price: 'Quoted on inspection' },
       { name: 'Relining (jacket)', price: 'From £75' },
     ],
   },
   {
     category: 'Zips',
     items: [
-      { name: 'Trouser zip replacement', price: 'From £25' },
+      { name: 'Trouser zip replacement', price: 'From £20' },
       { name: 'Dress zip replacement', price: 'From £28' },
-      { name: 'Jacket zip replacement', price: 'From £35' },
-      { name: 'Coat zip replacement', price: 'From £40' },
+      { name: 'Jacket zip replacement', price: 'Quoted on inspection' },
+      { name: 'Coat zip replacement', price: 'Quoted on inspection' },
       { name: 'Leather jacket zip replacement', price: 'Quoted on inspection' },
     ],
   },

@@ -53,7 +53,7 @@ const serviceSchema = {
 const zipTypes = [
   {
     title: 'Trouser Zip Replacement',
-    desc: 'Replacing a broken, stuck or seized trouser zip — preserving the original waistband, lining and facing. From £25.',
+    desc: 'Replacing a broken, stuck or seized trouser zip — preserving the original waistband, lining and facing. From £20.',
   },
   {
     title: 'Dress Zip Replacement',
@@ -61,11 +61,11 @@ const zipTypes = [
   },
   {
     title: 'Jacket & Coat Zip Replacement',
-    desc: 'Full-length jacket and coat zips — including chunky separating zips — replaced with matched hardware and an invisible finish. From £35.',
+    desc: 'Full-length jacket and coat zips — including chunky separating zips — replaced with matched hardware and an invisible finish. Quoted on inspection.',
   },
   {
     title: 'Skirt Zip Repair',
-    desc: 'Side zips, back zips and concealed zips on skirts and tailored pieces replaced to an invisible standard. From £25.',
+    desc: 'Side zips, back zips and concealed zips on skirts and tailored pieces replaced to an invisible standard. From £20.',
   },
   {
     title: 'Leather Jacket Zip',

@@ -62,9 +62,9 @@ const alterationTypes = [
   { title: 'Chest & Seat Letting Out', desc: 'Releasing seams to give more room where you need it without compromising the shape.' },
   { title: 'Sleeve Shortening & Lengthening', desc: 'Adjusting sleeve length with working buttonholes preserved. From £30.' },
   { title: 'Shoulder Adjustments', desc: 'The most complex alteration — tackled expertly by our master tailor. Quoted on inspection.' },
-  { title: 'Trouser Waist & Seat', desc: 'Taking in or letting out the trouser waist and seat for a perfect fit. From £22.' },
-  { title: 'Trouser Hemming', desc: 'Shortened to the right break — plain hem, turn-up or machine-stitched. From £18.' },
-  { title: 'Jacket Lining Repair', desc: 'Replacing or repairing torn and worn jacket linings to an invisible standard. From £35.' },
+  { title: 'Trouser Waist & Seat', desc: 'Taking in or letting out the trouser waist and seat for a perfect fit. From £25.' },
+  { title: 'Trouser Hemming', desc: 'Shortened to the right break — plain hem, turn-up or machine-stitched. From £25.' },
+  { title: 'Jacket Lining Repair', desc: 'Replacing or repairing torn and worn jacket linings to an invisible standard. Quoted on inspection.' },
   { title: 'Waistcoat Alterations', desc: 'Three-piece suits altered together for a perfectly matched result.' },
 ]
 

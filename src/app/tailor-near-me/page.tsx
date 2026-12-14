@@ -6,7 +6,7 @@ import FAQ, { faqSchema } from '@/components/FAQ'
 
 export const metadata: Metadata = {
   title: 'Tailor Near Me London | Mobile Tailor, We Come to You',
-  description: 'Need a tailor near you in Central London? We collect from your door, alter, and return in 5–7 days. Trouser hems from £18. No shop visit.',
+  description: 'Need a tailor near you in Central London? We collect from your door, alter, and return in 5–7 days. Trouser hems from £25. No shop visit.',
   alternates: { canonical: 'https://www.finetailors.co.uk/tailor-near-me' },
   keywords: [
     'tailor near me',
@@ -113,7 +113,7 @@ const nearMeFaq = {
       name: 'How much does a tailor near me cost in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Prices start from £18 for trouser shortening, £18 for trouser tapering, £25 for dress shortening, and £30 for jacket sleeve shortening. The home visit is included in the price — there is no separate call-out charge. An exact quote is provided after assessing the garments in person.',
+        text: 'Prices start from £25 for trouser shortening, £18 for trouser tapering, £25 for dress shortening, and £30 for jacket sleeve shortening. The home visit is included in the price — there is no separate call-out charge. An exact quote is provided after assessing the garments in person.',
       },
     },
     {

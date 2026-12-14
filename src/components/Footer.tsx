@@ -232,6 +232,14 @@ export default function Footer() {
         <div className="h-14" />
       </div>
 
+      {/* ── Pricing note ──────────────────────────── */}
+      <div className="px-8 lg:px-24 py-5 border-t border-divider/20 text-center">
+        <p className="font-sans text-[0.75rem] font-light leading-relaxed text-parchment/80 max-w-3xl mx-auto">
+          All prices on this website are starting (&ldquo;from&rdquo;) prices. The final price depends on the fabric, construction and condition of your garment and the work needed. We confirm your exact quote before any work begins.{' '}
+          <a href="/terms" className="underline hover:text-green-bright">Terms</a>
+        </p>
+      </div>
+
       {/* ── Service area text ─────────────────────── */}
       <div className="px-8 lg:px-24 py-4 border-t border-divider/20 text-center">
         <span className="font-sans text-[0.6rem] font-light tracking-[0.05em] text-green-soft/50">

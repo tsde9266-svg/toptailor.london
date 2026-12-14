@@ -24,7 +24,7 @@ const posts = [
   {
     slug: 'how-much-do-suit-alterations-cost-london',
     title: 'How Much Do Suit Alterations Cost in London? 2026 Guide',
-    excerpt: 'Clear London suit alteration prices: trouser hem from £18, jacket sleeve from £25, full suit from £60. Collection included. What drives costs up and when it\'s worth it.',
+    excerpt: 'Clear London suit alteration prices: trouser hem from £25, jacket sleeve from £30, full suit from £73. Collection included. What drives costs up and when it\'s worth it.',
     date: '2026-05-25',
     readTime: '7 min read',
   },

@@ -7,7 +7,7 @@ import BlogCTA from '@/components/BlogCTA'
 
 export const metadata: Metadata = {
   title: 'Dress Alterations Cost London 2026: Price Guide',
-  description: 'What dress alterations cost in London, from £22: shortening, taking in, zip replacement, and what makes a dress cost more.',
+  description: 'What dress alterations cost in London, from £18: straps, shortening, taking in, zip replacement, and what makes a dress cost more.',
   alternates: { canonical: 'https://www.finetailors.co.uk/blog/dress-alteration-cost-london' },
   keywords: [
     'dress alteration cost london',
@@ -28,7 +28,7 @@ const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
   headline: 'How Much Do Dress Alterations Cost in London?',
-  description: 'What dress alterations cost in London, from £22: shortening, taking in, zip replacement, and what makes a dress cost more.',
+  description: 'What dress alterations cost in London, from £18: straps, shortening, taking in, zip replacement, and what makes a dress cost more.',
   image: 'https://www.finetailors.co.uk/og-image.png',
   author: { '@type': 'Organization', '@id': 'https://www.finetailors.co.uk/#organization', name: 'Fine Tailors' },
   publisher: { '@type': 'Organization', '@id': 'https://www.finetailors.co.uk/#organization', name: 'Fine Tailors', logo: { '@type': 'ImageObject', url: 'https://www.finetailors.co.uk/logo-icon.png' } },
@@ -122,7 +122,7 @@ export default function DressAlterationCostLondon() {
             Wedding dress alterations are priced on inspection rather than by a standard rate, because the variation in construction, fabric, and complexity is enormous. A simple civil ceremony dress in plain crepe is a very different proposition to a structured cathedral gown with corset, boning, train, and beaded lace.
           </p>
           <p className="font-sans font-light text-muted leading-relaxed mb-12">
-            As a general guide, expect wedding dress alterations to start from £80–120 for basic work and rise significantly for complex multi-point adjustments. See our dedicated <Link href="/wedding-dress-alterations-london" className="text-hunter underline">wedding dress alterations guide</Link> for more detail.
+            As a general guide, expect wedding dress alterations to be quoted on inspection, as the cost depends heavily on fabric, layers and the number of adjustments. See our dedicated <Link href="/wedding-dress-alterations-london" className="text-hunter underline">wedding dress alterations guide</Link> for more detail.
           </p>
 
           <BlogCTA />

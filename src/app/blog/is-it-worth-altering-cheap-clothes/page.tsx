@@ -84,7 +84,7 @@ export default function IsItWorthAlteringCheapClothes() {
             The starting point is simple: <strong>if the alteration costs more than the garment is worth to you, do not alter it.</strong>
           </p>
           <p className="font-sans font-light text-muted leading-relaxed mb-4">
-            A £25 trouser hem on a £15 pair of trousers from Primark is almost never worth it — the garment itself has limited lifespan and the alteration cost exceeds replacement. A £25 trouser hem on a £90 pair of H&M trousers you wear weekly and love the fabric of? That is probably worth doing.
+            A trouser hem from £25 on a £15 pair of trousers from Primark is almost never worth it — the garment itself has limited lifespan and the alteration cost exceeds replacement. A trouser hem from £25 on a £90 pair of H&M trousers you wear weekly and love the fabric of? That is probably worth doing.
           </p>
           <p className="font-sans font-light text-muted leading-relaxed mb-8">
             A useful rule of thumb: <strong>if the alteration cost is more than 40–50% of the garment&apos;s replacement cost, think twice.</strong>
@@ -108,7 +108,7 @@ export default function IsItWorthAlteringCheapClothes() {
 
           <h2 className="font-playfair text-2xl font-medium text-charcoal mb-4">The Middle Ground — High Street Suits</h2>
           <p className="font-sans font-light text-muted leading-relaxed mb-12">
-            Suits from ASOS, Next, H&M, Zara, or similar retailers occupy interesting territory. The fabric is often decent. The construction is basic but functional. And these suits are almost universally worth having basic alterations done: trouser hem, leg taper, waist suppression on the jacket. For a total cost of £60–100, a £150 high-street suit can be made to look like a £400 garment. This is one of the best value propositions in dressing well.
+            Suits from ASOS, Next, H&M, Zara, or similar retailers occupy interesting territory. The fabric is often decent. The construction is basic but functional. And these suits are almost universally worth having basic alterations done: trouser hem, leg taper, waist suppression on the jacket. For a total starting from around £73, a £150 high-street suit can be made to look like a £400 garment. This is one of the best value propositions in dressing well.
           </p>
 
           <div className="border-t border-divider pt-10">

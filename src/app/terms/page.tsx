@@ -39,7 +39,7 @@ export default function TermsPage() {
             Terms of Service
           </h1>
           <p className="font-sans text-[0.8125rem] text-muted mb-12">
-            Last updated: July 2026
+            Last updated: December 2026
           </p>
 
           <Section title="1. Service Description">
@@ -47,7 +47,10 @@ export default function TermsPage() {
           </Section>
 
           <Section title="2. Pricing & Quotes">
-            <p>Prices shown on our website are guide prices only. A confirmed quote is provided after our tailor has inspected your garments. Work does not commence until you have approved the final price.</p>
+            <p>All prices shown on our website, including in price lists, service pages, blog articles and online booking estimates, are <strong className="font-medium text-charcoal">starting (&ldquo;from&rdquo;) prices</strong> for guidance only. They are not fixed prices or a binding offer.</p>
+            <p>Our work is individual to each garment, so the final price may be higher than the starting price shown. It depends on factors including the fabric and material, how the garment is constructed (for example linings, beading, pleats or original hems), its condition, and the type and amount of alteration or repair required.</p>
+            <p>A confirmed quote is provided after our tailor has inspected your garments. Work does not commence until you have approved the final price. If you do not approve it, we will return your garments unaltered.</p>
+            <p>If we find during the work that something further is needed, we will not carry it out or charge for it without your approval.</p>
             <p>A minimum order value of <strong className="font-medium text-charcoal">£20</strong> applies.</p>
             <p>For specialist items (leather garments, wedding and occasion wear), prices are provided on inspection and may vary based on the complexity of work required.</p>
           </Section>

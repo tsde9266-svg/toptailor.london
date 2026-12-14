@@ -107,15 +107,15 @@ export default function EveningWearAlterationsPage() {
             <tbody>
               {[
                 ['Gown hemming', 'From £35'],
-                ['Cocktail dress hemming', 'From £22'],
-                ['Bodice taking-in', 'From £35'],
-                ['Strap shortening or adjustment', 'From £15'],
+                ['Cocktail dress hemming', 'From £25'],
+                ['Bodice taking-in', 'Quoted on inspection'],
+                ['Strap shortening or adjustment', 'From £18'],
                 ['Zip replacement (dress)', 'From £28'],
-                ['Invisible zip installation', 'From £32'],
-                ['Layered skirt shortening', 'From £45'],
+                ['Invisible zip installation', 'From £28'],
+                ['Layered skirt shortening', 'From £35'],
                 ['Beaded or embellished hem', 'Quoted on inspection'],
                 ['Black tie jacket sleeve', 'From £30'],
-                ['Dinner suit trousers', 'From £18'],
+                ['Dinner suit trousers', 'From £25'],
                 ['Full gown re-cut', 'Quoted on inspection'],
               ].map(([name, price]) => (
                 <tr key={name} className="border-t border-divider">

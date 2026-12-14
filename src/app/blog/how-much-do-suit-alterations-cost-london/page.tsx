@@ -6,11 +6,11 @@ import FAQ, { faqSchema } from '@/components/FAQ'
 
 export const metadata: Metadata = {
   title: 'How Much Do Suit Alterations Cost in London? 2026 Guide | Fine Tailors',
-  description: 'Suit alteration prices in London 2026: trouser hem from £18, jacket sleeve from £25, full suit from £60. Collection included. Clear guide from Fine Tailors.',
+  description: 'Suit alteration prices in London 2026: trouser hem from £25, jacket sleeve from £30, full suit from £73. Collection included. Clear guide from Fine Tailors.',
   alternates: { canonical: 'https://www.finetailors.co.uk/blog/how-much-do-suit-alterations-cost-london' },
   openGraph: {
     title: 'How Much Do Suit Alterations Cost in London? 2026 Price Guide',
-    description: 'Clear suit alteration prices for London 2026. Trouser hem from £18, jacket sleeve from £25, full suit from £60. Collection included.',
+    description: 'Clear suit alteration prices for London 2026. Trouser hem from £25, jacket sleeve from £30, full suit from £73. Collection included.',
     url: 'https://www.finetailors.co.uk/blog/how-much-do-suit-alterations-cost-london',
     images: [{ url: '/og-image.png', width: 1200, height: 630, alt: 'Suit Alteration Costs London 2026 — Fine Tailors' }],
   },
@@ -32,7 +32,7 @@ const articleSchema = {
   '@id': 'https://www.finetailors.co.uk/blog/how-much-do-suit-alterations-cost-london',
   url: 'https://www.finetailors.co.uk/blog/how-much-do-suit-alterations-cost-london',
   headline: 'How Much Do Suit Alterations Cost in London? 2026 Guide',
-  description: 'Suit alteration prices in London 2026: trouser hem from £18, jacket sleeve from £25, full suit from £60. Collection included.',
+  description: 'Suit alteration prices in London 2026: trouser hem from £25, jacket sleeve from £30, full suit from £73. Collection included.',
   datePublished: '2026-05-25',
   dateModified: '2026-05-25',
   author: {
@@ -58,7 +58,7 @@ const faqPageSchema = {
       name: 'How much does it cost to alter a suit in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Suit alteration costs in London vary by alteration type. Trouser hemming starts from £18. Jacket sleeve shortening starts from £25. Taking in the jacket body starts from £35. A typical full suit alteration (jacket and trousers) costs between £60 and £120 depending on the extent of work. Fine Tailors includes collection and return from your Central London home in all alteration prices.',
+        text: 'Suit alteration costs in London vary by alteration type. Trouser hemming starts from £25. Jacket sleeve shortening starts from £30. Taking in the jacket body starts from £18. A typical full suit alteration (jacket and trousers) starts from £73. These are starting prices; the final price depends on fabric, condition and the extent of work. Fine Tailors includes collection and return from your Central London home in all alteration prices.',
       },
     },
     {
@@ -66,7 +66,7 @@ const faqPageSchema = {
       name: 'Is it worth altering a suit in London?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes — for any suit that fits well in most areas but not in one or two. A well-fitted suit looks significantly better than an expensive suit that does not fit. Trouser hemming for £18 or sleeve shortening for £25 transforms the appearance of a garment worth many times that price. The only suits not worth altering are those with structural problems (wrong shoulder width, incorrect jacket length) where the cost approaches the replacement cost of the suit itself.',
+        text: 'Yes — for any suit that fits well in most areas but not in one or two. A well-fitted suit looks significantly better than an expensive suit that does not fit. Trouser hemming from £25 or sleeve shortening from £30 transforms the appearance of a garment worth many times that price. The only suits not worth altering are those with structural problems (wrong shoulder width, incorrect jacket length) where the cost approaches the replacement cost of the suit itself.',
       },
     },
     {
@@ -115,7 +115,7 @@ export default function SuitAlterationCostBlogPost() {
             <em className="font-playfair italic">in London? 2026 Guide</em>
           </h1>
           <p className="font-sans font-light text-lg text-muted max-w-2xl leading-relaxed">
-            London suit alteration prices vary considerably — from £18 for a trouser hem to several hundred pounds for a full re-cut. This guide gives you clear starting prices for every common alteration, explains what drives the cost up or down, and covers what to expect from a collection-based service where there is no extra charge for pickup and delivery.
+            London suit alteration prices vary considerably — from £25 for a trouser hem to several hundred pounds for a full re-cut. This guide gives you clear starting prices for every common alteration, explains what drives the cost up or down, and covers what to expect from a collection-based service where there is no extra charge for pickup and delivery.
           </p>
         </div>
 
@@ -126,23 +126,23 @@ export default function SuitAlterationCostBlogPost() {
             <thead>
               <tr className="border-b-2 border-charcoal/10">
                 <th className="text-left py-3 pr-8 font-sans text-xs uppercase tracking-[0.15em] text-muted">Alteration</th>
-                <th className="text-left py-3 font-sans text-xs uppercase tracking-[0.15em] text-muted">London Price</th>
+                <th className="text-left py-3 font-sans text-xs uppercase tracking-[0.15em] text-muted">Starting Price</th>
               </tr>
             </thead>
             <tbody>
               {[
-                ['Trouser hemming (plain)', 'From £18'],
-                ['Trouser hemming (turn-up)', 'From £22'],
-                ['Trouser tapering', 'From £22'],
-                ['Trouser waist adjustment', 'From £22'],
-                ['Trouser seat adjustment', 'From £28'],
-                ['Jacket sleeve shortening (plain)', 'From £25'],
-                ['Jacket sleeve shortening (working buttonholes)', 'From £40'],
-                ['Jacket body taking-in (side seams)', 'From £35'],
-                ['Jacket chest letting-out', 'From £35'],
-                ['Waistcoat alterations', 'From £20'],
+                ['Trouser hemming (plain)', 'From £25'],
+                ['Trouser hemming (turn-up)', 'From £30'],
+                ['Trouser tapering', 'From £18'],
+                ['Trouser waist adjustment', 'From £25'],
+                ['Trouser seat adjustment', 'Quoted on inspection'],
+                ['Jacket sleeve shortening (plain)', 'From £30'],
+                ['Jacket sleeve shortening (working buttonholes)', 'From £65'],
+                ['Jacket body taking-in (side seams)', 'From £18'],
+                ['Jacket chest letting-out', 'Quoted on inspection'],
+                ['Waistcoat alterations', 'Quoted on inspection'],
                 ['Jacket shoulder adjustment', 'Quoted on inspection'],
-                ['Full suit (jacket + trousers)', 'From £60–£120'],
+                ['Full suit (jacket + trousers)', 'From £73'],
               ].map(([name, price]) => (
                 <tr key={name} className="border-t border-divider">
                   <td className="py-3 pr-8 font-sans font-light text-sm text-charcoal">{name}</td>
@@ -164,7 +164,7 @@ export default function SuitAlterationCostBlogPost() {
           </p>
           <div className="space-y-4">
             {[
-              ['Working buttonholes on jacket sleeves', 'A jacket with working buttonholes (also called surgeon&apos;s cuffs) requires each hole to be carefully redone after sleeve shortening — this adds £10–£20 to the sleeve price.'],
+              ['Working buttonholes on jacket sleeves', 'A jacket with working buttonholes (also called surgeon&apos;s cuffs) requires each hole to be carefully redone after sleeve shortening — this is why working-buttonhole sleeves start from £65.'],
               ['Canvas construction', 'Bespoke and high-quality suits often have a floating canvas chest piece rather than a fused chest. Working around this without disturbing the canvas requires more time and skill.'],
               ['The extent of the alteration', 'Taking a trouser in by 2cm is different from taking it in by 5cm — the latter requires re-tapering through the thigh and seat to maintain the correct silhouette.'],
               ['Fabric type', 'Delicate fabrics (silk, wool crêpe, heavy tweed) require slower, more careful work than standard polyester blends. Premium fabric = slightly higher price.'],
@@ -185,7 +185,7 @@ export default function SuitAlterationCostBlogPost() {
             Almost always, yes — with one exception. If the fundamental proportions of the suit are wrong (the shoulder sits too wide, the jacket is too long relative to your torso, the chest is too small to let out), the alteration cost can approach the replacement cost of the suit. In those cases, a tailor will tell you honestly.
           </p>
           <p className="font-sans font-light text-muted leading-relaxed mb-4">
-            For the common scenarios — trousers bought online that need hemming, an off-the-peg suit where the jacket is right but the sleeves are half an inch too long, a trouser that fits at the waist but is slightly wide at the thigh — the alteration cost is small relative to the improvement in appearance. A £25 sleeve shortening on a £400 suit is not a question.
+            For the common scenarios — trousers bought online that need hemming, an off-the-peg suit where the jacket is right but the sleeves are half an inch too long, a trouser that fits at the waist but is slightly wide at the thigh — the alteration cost is small relative to the improvement in appearance. A sleeve shortening from £30 on a £400 suit is not a question.
           </p>
           <p className="font-sans font-light text-muted leading-relaxed">
             The same logic applies to inherited suits, archive pieces, or suits bought in the wrong size during a sale. Provided the construction is sound and the shoulder fits, nearly any suit can be brought to a good fit.
