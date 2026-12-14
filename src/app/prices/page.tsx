@@ -81,11 +81,7 @@ export default function PricesPage() {
         {/* Categories */}
         <div className="px-8 lg:px-24 py-12 space-y-12 max-w-4xl">
           <div className="border border-hunter/20 bg-hunter/5 p-6">
-            <p className="font-playfair text-base font-medium text-charcoal mb-2">Please note: these are starting prices</p>
-            <p className="font-sans font-light text-sm text-muted leading-relaxed">
-              Every garment is different. The final price depends on the fabric, construction and condition of your item and the amount of work needed, so it may be higher than the starting price shown. We inspect your garment and confirm the exact price before any work begins — you only go ahead if you approve it. See our{' '}
-              <Link href="/terms" className="text-hunter underline">Terms of Service</Link>.
-            </p>
+            <p className="font-playfair text-base font-medium text-charcoal">Please note: these are starting prices</p>
           </div>
           {categories.map(cat => {
             const desc       = descriptions[cat.id]
